@@ -23,7 +23,7 @@ Small office network infrastructure designed for the HR, Finance, and IT departm
 * DHCP configured on the router for all PCs
 * Inter-network routing via directly connected networks (single router, no static routes)
 * Extended ACLs: IT can access all printers, while HR and Finance are restricted to their respective departmental printers
-* ![Topologi](screenshots/01-topologi.png)
+* ![Topologi](screenshots/01-Topologi.png)
 
 ## Testing & Verification
 * `ping`
